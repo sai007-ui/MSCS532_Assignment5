@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Assignment 5: Quicksort Algorithm – Implementation, Analysis, and Randomization
 
 ## Student Information
@@ -267,3 +268,6 @@ The primary findings of this project are:
 
 This project successfully implemented deterministic and randomized versions of Quicksort and evaluated their performance through theoretical and empirical analysis. The results demonstrated that while deterministic Quicksort performs efficiently on many datasets, it can experience severe performance degradation when processing sorted or reverse-sorted inputs. Randomized Quicksort effectively mitigates this issue by selecting pivots randomly, resulting in more balanced partitions and more consistent execution times. The findings reinforce the importance of algorithm design choices and highlight the practical advantages of randomized algorithms in real-world applications.
 
+=======
+# MSCS532_Assignment5
+>>>>>>> 2b2ee183e839a04c047e851ac771b55835327911
